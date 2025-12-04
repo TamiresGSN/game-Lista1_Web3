@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Catch Game - Reiner Knizia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Catch Strategy Game</h1>
+        <div id="status">Conecte-se para jogar...</div>
+        <button id="btnConnect" onclick="connect()">Entrar no Jogo</button>
+        <button id="btnRestart" onclick="restart()" style="display:none;">Reiniciar</button>
+        
+        <div class="scoreboard">
+            <div>Jogador 1 (Vertical): <span id="score1">0</span></div>
+            <div>Jogador 2 (Horizontal): <span id="score2">0</span></div>
+        </div>
+
+        <div id="board"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
